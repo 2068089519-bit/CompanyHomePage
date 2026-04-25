@@ -26,7 +26,7 @@
         <a href="#service">服务流程</a>
         <a href="#team-intro">团队介绍</a>
         <a href="#company-activities">公司动态</a>
-        <a href="#"><i class="fas fa-search"></i></a> 
+        <button class="search-btn"><i class="fas fa-search"></i></button> 
       </nav>
       <div class="burger">
         <div class="burger-line1"></div>
@@ -34,6 +34,30 @@
         <div class="burger-line3"></div>
       </div>
     </header>
+    
+    <!-- 搜索框模态框 -->
+    <div class="search-modal" id="searchModal">
+      <div class="search-modal-content">
+        <div class="search-modal-header">
+          <h3>搜索</h3>
+          <button class="search-close-btn" id="searchCloseBtn"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="search-input-wrapper">
+          <input type="text" class="search-input" id="searchInput" placeholder="输入关键词搜索...">
+          <button class="search-submit-btn" id="searchSubmitBtn"><i class="fas fa-search"></i></button>
+        </div>
+        <div class="search-suggestions" id="searchSuggestions">
+          <p class="search-suggestions-title">热门搜索</p>
+          <div class="search-tags">
+            <span class="search-tag">网站建设</span>
+            <span class="search-tag">移动应用</span>
+            <span class="search-tag">UI设计</span>
+            <span class="search-tag">品牌推广</span>
+            <span class="search-tag">SEO优化</span>
+          </div>
+        </div>
+      </div>
+    </div>
     <div id="home" class="glide">
       <div class="glide__track" data-glide-el="track">
         <div class="glide__slides">
@@ -221,8 +245,8 @@
             <div class="profile-image">
               <img src="./static/images/man-wearing-black-suit-2955376.jpg" alt="">
             </div>
-            <h4 class="name">张三</h4>
-            <p class="position">前端工程师</p>
+            <h4 class="name">陈明远</h4>
+            <p class="position">技术总监</p>
             <ul class="social-links">
               <li><a href="http://www.baidu"><i class="fab fa-weixin"></i></a></li>
               <li><a href="http://www.baidu"><i class="fab fa-weibo"></i></a></li>
@@ -234,8 +258,8 @@
             <div class="profile-image">
               <img src="./static/images/business-woman-2697954_1920.jpg" alt="">
             </div>
-            <h4 class="name">李四</h4>
-            <p class="position">前端工程师</p>
+            <h4 class="name">林雨晴</h4>
+            <p class="position">UI/UX 设计师</p>
             <ul class="social-links">
               <li><a href="http://www.baidu"><i class="fab fa-weixin"></i></a></li>
               <li><a href="http://www.baidu"><i class="fab fa-weibo"></i></a></li>
@@ -247,8 +271,8 @@
             <div class="profile-image">
               <img src="./static/images/selective-focus-photograph-of-man-wearing-gray-suit-jacket-1138903.jpg" alt="">
             </div>
-            <h4 class="name">王五</h4>
-            <p class="position">前端工程师</p>
+            <h4 class="name">赵子豪</h4>
+            <p class="position">后端架构师</p>
             <ul class="social-links">
               <li><a href="http://www.baidu"><i class="fab fa-weixin"></i></a></li>
               <li><a href="http://www.baidu"><i class="fab fa-weibo"></i></a></li>
@@ -260,8 +284,8 @@
             <div class="profile-image">
               <img src="./static/images/smiling-woman-wearing-black-sweater-1587009.jpg" alt="">
             </div>
-            <h4 class="name">赵六</h4>
-            <p class="position">前端工程师</p>
+            <h4 class="name">周雨薇</h4>
+            <p class="position">产品经理</p>
             <ul class="social-links">
               <li><a href="http://www.baidu"><i class="fab fa-weixin"></i></a></li>
               <li><a href="http://www.baidu"><i class="fab fa-weibo"></i></a></li>
