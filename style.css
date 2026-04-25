@@ -32,6 +32,11 @@ img {
   --radius-md: 8px;
   --radius-lg: 12px;
   --radius-xl: 16px;
+  --dark-bg-color: #0f172a;
+  --dark-bg-secondary: #1e293b;
+  --dark-border-color: #334155;
+  --dark-text-color: #e2e8f0;
+  --dark-text-secondary: #94a3b8;
 }
 
 /* 栅格布局 */
@@ -198,7 +203,7 @@ header.sticky nav a:hover {
   align-items: center;
   justify-content: center;
   flex-direction: column;
-  background-color: #ffffff;
+  background-color: var(--dark-bg-color);
 }
 
 section {
@@ -211,12 +216,12 @@ section {
 
 .section-bg {
   position: relative;
-  background-color: #f8fafc;
+  background-color: var(--dark-bg-secondary);
 }
 
 .title1 {
   font-size: 32px;
-  color: var(--text-color-darker);
+  color: var(--dark-text-color);
   font-weight: 700;
   position: relative;
   padding-bottom: 16px;
@@ -238,7 +243,7 @@ section {
 .intro {
   margin: 24px 0 48px 0;
   font-size: 17px;
-  color: var(--text-color-gray);
+  color: var(--dark-text-secondary);
   text-align: center;
   max-width: 600px;
   line-height: 1.8;
@@ -263,11 +268,11 @@ section {
   align-items: center;
   text-align: center;
   padding: 32px 24px;
-  background-color: #ffffff;
+  background-color: var(--dark-bg-secondary);
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-sm);
   transition: all 0.3s ease;
-  border: 1px solid var(--border-color);
+  border: 1px solid var(--dark-border-color);
 }
 
 .feature:hover {
@@ -298,13 +303,13 @@ section {
 
 .feature-title {
   font-size: 18px;
-  color: var(--text-color-darker);
+  color: var(--dark-text-color);
   font-weight: 600;
   margin-bottom: 12px;
 }
 
 .feature-content {
-  color: var(--text-color-gray);
+  color: var(--dark-text-secondary);
   font-size: 14px;
   line-height: 1.7;
 }
@@ -314,7 +319,7 @@ section {
   max-width: 1280px;
   padding: 80px 48px;
   width: 100%;
-  background-color: #f8fafc;
+  background-color: var(--dark-bg-secondary);
 }
 
 .filter-btns {
@@ -327,9 +332,9 @@ section {
 }
 
 .filter-btn {
-  background-color: #ffffff;
-  border: 2px solid var(--border-color);
-  color: var(--text-color-gray);
+  background-color: var(--dark-bg-color);
+  border: 2px solid var(--dark-border-color);
+  color: var(--dark-text-secondary);
   padding: 10px 24px;
   border-radius: var(--radius-md);
   cursor: pointer;
@@ -445,9 +450,9 @@ section {
   flex-direction: column;
   align-items: flex-start;
   padding: 32px;
-  background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
+  background: linear-gradient(135deg, var(--dark-bg-secondary) 0%, var(--dark-bg-color) 100%);
   border-radius: var(--radius-lg);
-  border: 1px solid var(--border-color);
+  border: 1px solid var(--dark-border-color);
   transition: all 0.3s ease;
   position: relative;
   overflow: hidden;
@@ -496,14 +501,14 @@ section {
 }
 
 .service-item .service-title {
-  color: var(--text-color-darker);
+  color: var(--dark-text-color);
   font-size: 20px;
   font-weight: 600;
   margin-bottom: 12px;
 }
 
 .service-item .service-content {
-  color: var(--text-color-gray);
+  color: var(--dark-text-secondary);
   line-height: 1.7;
   font-size: 14px;
 }
@@ -513,7 +518,7 @@ section {
   margin-top: 0;
   padding-top: 80px;
   padding-bottom: 80px;
-  background-color: #f8fafc;
+  background-color: var(--dark-bg-secondary);
 }
 
 .team-members {
@@ -525,7 +530,7 @@ section {
 }
 
 .team-member {
-  background-color: white;
+  background-color: var(--dark-bg-color);
   border-radius: var(--radius-xl);
   text-align: center;
   padding-bottom: 32px;
@@ -535,7 +540,7 @@ section {
   align-items: center;
   overflow: hidden;
   box-shadow: var(--shadow-sm);
-  border: 1px solid var(--border-color);
+  border: 1px solid var(--dark-border-color);
 }
 
 .profile-image {
@@ -577,7 +582,7 @@ section {
   margin-top: 24px;
   font-size: 18px;
   font-weight: 600;
-  color: var(--text-color-darker);
+  color: var(--dark-text-color);
   letter-spacing: 0.5px;
 }
 
@@ -587,7 +592,7 @@ section {
   font-weight: 500;
   margin-top: 8px;
   margin-bottom: 20px;
-  background-color: rgba(59, 130, 246, 0.1);
+  background-color: rgba(59, 130, 246, 0.2);
   padding: 4px 16px;
   border-radius: 20px;
 }
@@ -695,12 +700,12 @@ section {
 }
 
 .activity {
-  background-color: white;
+  background-color: var(--dark-bg-secondary);
   border-radius: var(--radius-xl);
   overflow: hidden;
   transition: all 0.4s ease;
   box-shadow: var(--shadow-sm);
-  border: 1px solid var(--border-color);
+  border: 1px solid var(--dark-border-color);
 }
 
 .act-image-wrapper {
@@ -739,7 +744,7 @@ section {
 .activity .meta {
   padding: 24px 24px 0 24px;
   margin-bottom: 12px;
-  color: var(--text-color-gray);
+  color: var(--dark-text-secondary);
   font-size: 13px;
   display: flex;
   gap: 24px;
@@ -756,7 +761,7 @@ section {
 }
 
 .act-title {
-  color: var(--text-color-darker);
+  color: var(--dark-text-color);
   font-size: 18px;
   font-weight: 600;
   margin-bottom: 12px;
@@ -770,7 +775,7 @@ section {
 }
 
 .activity article {
-  color: var(--text-color-gray);
+  color: var(--dark-text-secondary);
   letter-spacing: 0.3px;
   line-height: 1.7;
   font-size: 14px;
@@ -1012,7 +1017,7 @@ header.sticky .search-btn:hover {
 }
 
 .search-modal-content {
-  background-color: white;
+  background-color: var(--dark-bg-secondary);
   width: 100%;
   max-width: 600px;
   border-radius: var(--radius-xl);
@@ -1020,6 +1025,7 @@ header.sticky .search-btn:hover {
   padding: 32px;
   transform: translateY(-20px);
   transition: transform 0.3s ease;
+  border: 1px solid var(--dark-border-color);
 }
 
 .search-modal.active .search-modal-content {
@@ -1036,13 +1042,13 @@ header.sticky .search-btn:hover {
 .search-modal-header h3 {
   font-size: 20px;
   font-weight: 600;
-  color: var(--text-color-darker);
+  color: var(--dark-text-color);
 }
 
 .search-close-btn {
   background: none;
   border: none;
-  color: var(--text-color-gray);
+  color: var(--dark-text-secondary);
   cursor: pointer;
   width: 36px;
   height: 36px;
@@ -1055,8 +1061,8 @@ header.sticky .search-btn:hover {
 }
 
 .search-close-btn:hover {
-  background-color: var(--secondary-color);
-  color: var(--text-color-darker);
+  background-color: var(--dark-bg-color);
+  color: var(--dark-text-color);
   transform: rotate(90deg);
 }
 
@@ -1069,21 +1075,22 @@ header.sticky .search-btn:hover {
 .search-input {
   flex: 1;
   padding: 16px 20px;
-  border: 2px solid var(--border-color);
+  border: 2px solid var(--dark-border-color);
   border-radius: var(--radius-lg);
   font-size: 16px;
-  color: var(--text-color-darker);
+  color: var(--dark-text-color);
+  background-color: var(--dark-bg-color);
   transition: all 0.3s ease;
   outline: none;
 }
 
 .search-input:focus {
   border-color: var(--primary-color);
-  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
 }
 
 .search-input::placeholder {
-  color: var(--text-color-gray);
+  color: var(--dark-text-secondary);
 }
 
 .search-submit-btn {
@@ -1109,13 +1116,13 @@ header.sticky .search-btn:hover {
 
 .search-suggestions {
   padding-top: 24px;
-  border-top: 1px solid var(--border-color);
+  border-top: 1px solid var(--dark-border-color);
 }
 
 .search-suggestions-title {
   font-size: 14px;
   font-weight: 500;
-  color: var(--text-color-dark-gray);
+  color: var(--dark-text-secondary);
   margin-bottom: 16px;
 }
 
@@ -1127,17 +1134,17 @@ header.sticky .search-btn:hover {
 
 .search-tag {
   padding: 8px 16px;
-  background-color: var(--secondary-color);
-  color: var(--text-color-gray);
+  background-color: var(--dark-bg-color);
+  color: var(--dark-text-secondary);
   border-radius: 20px;
   font-size: 14px;
   cursor: pointer;
   transition: all 0.3s ease;
-  border: 1px solid transparent;
+  border: 1px solid var(--dark-border-color);
 }
 
 .search-tag:hover {
-  background-color: rgba(59, 130, 246, 0.1);
+  background-color: rgba(59, 130, 246, 0.2);
   color: var(--primary-color);
   border-color: var(--primary-color);
   transform: translateY(-2px);
@@ -1176,26 +1183,26 @@ header.sticky .search-btn:hover {
   }
 
   header.open nav {
-    display: grid;
-    position: absolute;
-    left: 0;
-    top: 0;
-    width: 100vw;
-    height: 100vh;
-    background-color: white;
-    grid-auto-rows: max-content;
-    justify-items: end;
+  display: grid;
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: var(--dark-bg-color);
+  grid-auto-rows: max-content;
+  justify-items: end;
 
-    padding: 0 40px;
-    opacity: 0;
-    animation: slideDown 0.6s ease-out forwards;
-  }
+  padding: 0 40px;
+  opacity: 0;
+  animation: slideDown 0.6s ease-out forwards;
+}
 
   header.open nav > * {
     font-size: 18px;
     margin: 4px 0;
     opacity: 0;
-    color: var(--text-color-darker);
+    color: var(--dark-text-color);
     animation: showMenu 0.5s linear forwards 0.4s;
   }
 
