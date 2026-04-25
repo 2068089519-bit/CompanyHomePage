@@ -134,3 +134,59 @@ const burgerEl = document.querySelector(".burger");
 burgerEl.addEventListener("click", () => {
   headerEl.classList.toggle("open");
 })
+
+// 搜索功能
+const searchBtn = document.querySelector(".search-btn");
+const searchModal = document.getElementById("searchModal");
+const searchCloseBtn = document.getElementById("searchCloseBtn");
+const searchInput = document.getElementById("searchInput");
+const searchSubmitBtn = document.getElementById("searchSubmitBtn");
+const searchTags = document.querySelectorAll(".search-tag");
+
+function openSearchModal() {
+  searchModal.classList.add("active");
+  setTimeout(() => {
+    searchInput.focus();
+  }, 300);
+  document.body.style.overflow = "hidden";
+}
+
+function closeSearchModal() {
+  searchModal.classList.remove("active");
+  document.body.style.overflow = "";
+}
+
+searchBtn.addEventListener("click", openSearchModal);
+searchCloseBtn.addEventListener("click", closeSearchModal);
+
+searchModal.addEventListener("click", (e) => {
+  if (e.target === searchModal) {
+    closeSearchModal();
+  }
+});
+
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && searchModal.classList.contains("active")) {
+    closeSearchModal();
+  }
+});
+
+searchTags.forEach(tag => {
+  tag.addEventListener("click", () => {
+    searchInput.value = tag.textContent;
+    searchInput.focus();
+  });
+});
+
+searchSubmitBtn.addEventListener("click", () => {
+  const searchValue = searchInput.value.trim();
+  if (searchValue) {
+    alert(`搜索: "${searchValue}"\n\n(这是一个演示功能，实际搜索需要后端支持)`);
+  }
+});
+
+searchInput.addEventListener("keypress", (e) => {
+  if (e.key === "Enter") {
+    searchSubmitBtn.click();
+  }
+});
